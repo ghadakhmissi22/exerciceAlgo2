@@ -1,0 +1,57 @@
+// Problème 1 : Somme des éléments distincts de deux ensembles
+Algorithme SommeElementsDistincts
+Début
+    // Définir les ensembles
+    Ensemble1 ← [3, 1, 7, 9]
+    Ensemble2 ← [2, 4, 1, 9, 3]
+    
+    somme ← 0
+
+    // Parcourir Ensemble1
+    Pour i de 0 à longueur(Ensemble1)-1 faire
+        si Ensemble1[i] n'est pas dans Ensemble2 alors
+            somme ← somme + Ensemble1[i]
+        Fin si
+    Fin pour
+
+    // Parcourir Ensemble2
+    Pour i de 0 à longueur(Ensemble2)-1 faire
+        si Ensemble2[i] n'est pas dans Ensemble1 alors
+            somme ← somme + Ensemble2[i]
+        Fin si
+    Fin pour
+
+    Écrire "Somme des éléments distincts : ", somme
+Fin
+// Problème 2 : Produit scalaire et orthogonalité
+Algorithme VerifierOrthogonalité
+Début
+    n ← nombre de couples de vecteurs
+    Pour k de 1 à n faire
+        Lire v1  // vecteur 1
+        Lire v2  // vecteur 2
+        Déclarer ps: Réel
+        Appel dot_product(ps, v1, v2)
+        Si ps = 0 alors
+            Écrire "Les vecteurs sont orthogonaux"
+        Sinon
+            Écrire "Les vecteurs ne sont pas orthogonaux"
+        Fin si
+    Fin pour
+Fin
+// Algorithme pour vérifier si n couples de vecteurs sont orthogonaux :
+Algorithme VerifierOrthogonalité
+Début
+    n ← nombre de couples de vecteurs
+    Pour k de 1 à n faire
+        Lire v1  // vecteur 1
+        Lire v2  // vecteur 2
+        Déclarer ps: Réel
+        Appel dot_product(ps, v1, v2)
+        Si ps = 0 alors
+            Écrire "Les vecteurs sont orthogonaux"
+        Sinon
+            Écrire "Les vecteurs ne sont pas orthogonaux"
+        Fin si
+    Fin pour
+Fin
